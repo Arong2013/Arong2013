@@ -6,6 +6,9 @@
   <a href="https://agreeable-teller-4d9.notion.site/PORTFOLIO-240507d981e78034a92bee46bfabad40?source=copy_link">
     <img src="https://img.shields.io/badge/Notion-포트폴리오_상세보기-182230?style=for-the-badge&logo=notion&logoColor=white" alt="Notion Portfolio" />
   </a>
+  <a href="https://github.com/Arong2013/Unity-Core-Systems">
+    <img src="https://img.shields.io/badge/Code-DI_·_Firebase_핵심코드-4167B2?style=for-the-badge&logo=github&logoColor=white" alt="Unity Core Systems" />
+  </a>
   <a href="mailto:alongzipsa@gmail.com">
     <img src="https://img.shields.io/badge/Email-alongzipsa@gmail.com-009D63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -15,7 +18,7 @@
 
 ## Main Projects
 
-> 팀 유료 에셋 라이선스 보호를 위해 메인 프로젝트 원본 저장소는 비공개로 운영 중이며, 상세 구현 내용과 시연 영상은 아래 링크와 [Notion 포트폴리오](https://agreeable-teller-4d9.notion.site/PORTFOLIO-240507d981e78034a92bee46bfabad40?source=copy_link)에서 확인하실 수 있습니다.
+> 팀 유료 에셋 라이선스 보호를 위해 게임 원본 저장소는 비공개로 운영 중이며, 직접 구현한 **DI · Firebase 핵심 코드**는 [`Unity-Core-Systems`](https://github.com/Arong2013/Unity-Core-Systems)에서 바로 확인하실 수 있습니다.
 
 ### 1. Drive.exe — `3D 차량 플랫포머` · `BUILD 051 / G-STAR 2026 전시`
 - **기간 · 인원**: `2025.09 – 2026.06` · 총 15인 (기획 2 · **프로그래머 3 · 리드** · 아트 10)
@@ -24,7 +27,7 @@
   - **퍼펙트 시프트 연출**: 카메라 줌인 · 외곽 줌 블러 · 계기판 확대 · 효과음 동시 피드백 및 인스펙터 실시간 조절 환경 구성
   - **주행 · 화물 물리 보정**: 바퀴 높이 차로 인한 전복 방지 수평 보정 및 화물 짐칸 자력 고정 구현
   - **팀 공통 경량 DI 보완 · 적용**: MadHouse에서 제작한 DI를 팀 협업에 맞게 개선해 3인 프로그래머의 객체 생성 · 연결 · 해제 규칙 통일
-- **영상**: [트레일러](https://drive.google.com/file/d/1NIRnq_q4UlwUnmzSCrFiaCyPfZiSp2o4/view?usp=drivesdk) · [퍼펙트 시프트](https://drive.google.com/file/d/1hggU0GnZ2cBqtfvySz-W3i_K-ZaabZzD/view?usp=drivesdk) · [물리 보정](https://drive.google.com/file/d/1DSFT1dJ3nDd0unej_1RUvcrDX3E3iHyW/view?usp=drivesdk)
+- **코드 · 영상**: [경량 DI 코드](https://github.com/Arong2013/Unity-Core-Systems/tree/main/LightweightDI) · [트레일러](https://drive.google.com/file/d/1NIRnq_q4UlwUnmzSCrFiaCyPfZiSp2o4/view?usp=drivesdk) · [퍼펙트 시프트](https://drive.google.com/file/d/1hggU0GnZ2cBqtfvySz-W3i_K-ZaabZzD/view?usp=drivesdk) · [물리 보정](https://drive.google.com/file/d/1DSFT1dJ3nDd0unej_1RUvcrDX3E3iHyW/view?usp=drivesdk)
 
 ---
 
@@ -36,7 +39,7 @@
   - **전투 타격감 개선**: Unity `Animation Curve` 타격 구간 단축(`0.30초 → 0.10초`) · 복귀 구간 연장으로 속도 대비 극대화
   - **Firebase 병렬 저장**: `Task.WhenAll` 기반 3종 데이터(`UStage` · `UPlayer` · `UUser`) 동시 저장 및 `AutoFixer<T>` 누락 값 자동 복구
   - **경량 DI 첫 도입**: AdMob SDK · 저장 기능을 인터페이스 주입으로 분리
-- **영상**: [플레이 영상](https://youtube.com/shorts/FJFyyjYtVck?si=nPks6WvBUs2612Vm) · [주사위 연출](https://drive.google.com/file/d/17KoglykQF8RggDBpfoONh7aJLTF_sUBE/view?usp=drivesdk) · [전투 타격감](https://drive.google.com/file/d/1ipsD4giETT-pAfAr9QORC5c7pJbjjjJx/view?usp=drivesdk)
+- **코드 · 영상**: [Firebase 병렬 저장 코드](https://github.com/Arong2013/Unity-Core-Systems/tree/main/FirebaseParallelSave) · [플레이 영상](https://youtube.com/shorts/FJFyyjYtVck?si=nPks6WvBUs2612Vm) · [주사위 연출](https://drive.google.com/file/d/17KoglykQF8RggDBpfoONh7aJLTF_sUBE/view?usp=drivesdk) · [전투 타격감](https://drive.google.com/file/d/1ipsD4giETT-pAfAr9QORC5c7pJbjjjJx/view?usp=drivesdk)
 
 <br/>
 
